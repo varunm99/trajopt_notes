@@ -1,0 +1,37 @@
+---
+title: "Realizing Robust Bipedal Locomotion through Reachability Analysis"
+author: "Varun Madabushi"
+format: revealjs
+---
+
+## Hybrid Dynamical Systems
+
+A hybrid dynamical system (HDS) is a system with a continuous *flow* and a discrete *event*
+$$
+\dot{x} = f(x, u) \quad \forall x \notin \mathcal{S} \\
+x^+ = \Delta (x^-) \quad \forall x \in \mathcal{S}
+$$
+
+Example: Bipedal Walking
+
+- Foot hitting the ground results in a discrete jump event
+- Otherwise, foot swings freely and regular equations of motion apply
+
+## Hybrid Dynamical Systems
+
+Hybrid Dynamical Systems can be used for trajectory synthesis:
+
+$$
+\arg\min_{x, u} \int_0^T J(x, u) dt \\
+\begin{align}
+\textrm{s.t} \quad & \dot{x} = f(x, u) \\
+& x(t < T) \notin \mathcal{S}, x(T) \in \mathcal{S} \\
+& x(0) = \Delta(x(T)) \\
+\end{align}
+$$
+
+We can produce a trajectory for an HDS which 
+
+## Robust Hybrid Dynamical Systems
+
+**Research Question**: How do we 
